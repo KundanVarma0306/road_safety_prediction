@@ -1,0 +1,7 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+models/
+US_Accidents_March23.csv
+.DS_Store
